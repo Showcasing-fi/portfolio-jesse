@@ -1,0 +1,8 @@
+{
+  "username": "your-username",
+  "deployPath": "/your-username/",
+  "siteTitle": "Your Portfolio",
+  "outputDir": "dist",
+  "installCommand": "npm ci",
+  "buildCommand": "npm run build"
+}
